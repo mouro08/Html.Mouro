@@ -1,28 +1,28 @@
 /* General styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: #333333;
-    margin: 0;
-    padding: 0;
+    background-color: #AD1818;;
+    color: #1;
+    margin: 200;
+    padding: 200;
 }
 
 /* Header */
 header {
-    background-color: #ffffff;
-    padding: 25px;
+    background-color: #18AB86;
+    padding: 29px;
 }
 
 /* Personal information */
 .profile-container {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 40px;
 }
 
 #profile-photo {
-    width: 140px;
-    height: 140px;
+    width: 200px;
+    height: 200px;
     border-radius: 50%;
     border: 3px solid #2c3e50;
 }
